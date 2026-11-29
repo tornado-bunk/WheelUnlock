@@ -2,6 +2,12 @@
 
 Native Apple Silicon macOS menu bar app (Liquid Glass) that fixes the **Logitech G27** USB disconnect loop on modern macOS and unlocks native mode (`0x046D:0xC29B`) with full **900° rotation** — with **zero external dependencies**.
 
+<p align="center">
+  <img src="screenshots/wheelunlock.png" width="320" alt="WheelUnlock Menu Bar Popover" />
+  &nbsp;&nbsp;
+  <img src="screenshots/tester.png" width="320" alt="WheelUnlock Live Input Tester" />
+</p>
+
 ## Why?
 
 On modern macOS (Apple Silicon), plugging in a Logitech G27 starts it in legacy compatibility mode (`046D:C294`). macOS's `IOUserUSBHostHIDDevice` / `gamecontrollerd` fails to read Endpoint `0x81` (`0xe00002ed transaction error`), causing an endless ~370 ms disconnect/reconnect loop.
@@ -12,7 +18,8 @@ On modern macOS (Apple Silicon), plugging in a Logitech G27 starts it in legacy 
 
 - **Instant Auto-Unlock**: Event-driven IOKit hotplug detection (0% idle CPU) switches `0xC294 → 0xC29B` immediately on plug-in.
 - **Rotation Range Selector**: Quickly set operating range (`200°`, `360°`, `540°`, `720°`, `900°`).
-- **Liquid Glass UI**: Built natively with SwiftUI for macOS 26+ (Menu Bar popover + compact window).
+- **Live Input Tester**: Real-time steering angle, pedals (clutch/brake/gas), H-shifter gear (`1–6`, `R`), D-pad, and all 23 buttons — active only while open (0% idle CPU).
+- **Liquid Glass UI**: Pure menu bar app built natively with SwiftUI for macOS 26+.
 - **Zero Dependencies**: Pure Swift + IOKit (no Homebrew, no `libusb`, no kernel extensions).
 - **Launch at Login**: Native `SMAppService` support.
 
