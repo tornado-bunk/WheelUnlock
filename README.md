@@ -28,6 +28,10 @@ On modern macOS (Apple Silicon), plugging in a Logitech G27 starts it in legacy 
 - **Zero Dependencies**: Pure Swift + IOKit (no Homebrew, no `libusb`, no kernel extensions).
 - **Launch at Login**: Native `SMAppService` support.
 
+## Tested Games
+
+- **Euro Truck Simulator 2** (Native macOS via Rosetta 2)
+
 ## Requirements
 
 - macOS 26.0+ (Apple Silicon / Intel)

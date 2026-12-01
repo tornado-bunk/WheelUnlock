@@ -28,6 +28,7 @@ struct ContentView: View {
         }
         .padding(16)
         .frame(width: 348)
+        .fixedSize(horizontal: false, vertical: true)
         .animation(.snappy(duration: 0.25), value: controller.state)
         .animation(.snappy(duration: 0.25), value: showTester)
         .onChange(of: showTester) { _, open in
